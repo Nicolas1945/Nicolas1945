@@ -1,61 +1,36 @@
-<div align="center">
-  
-  
-# 📁 Portfólio de Nicolas1945
+# Nicolas Pereira de Souza
 
-## 🌳 Engenheiro Florestal | 👀 Visão Computacional | 🛰️ Sensoriamento Remoto | 🪲 Entomologista | 🤖 Inteligência Artificial
+Engenheiro florestal. Trabalho com sensoriamento remoto, drones e visão computacional aplicados a florestas e agricultura.
 
+Já atuei em projetos de manejo do solo, prevenção de incêndios florestais e conservação de bacias hidrográficas. No mestrado em Engenharia Agrícola usei imagens de drone e redes neurais para detectar doenças no café. Hoje uso as mesmas ferramentas para mapear plantios, acompanhar mudanças de uso do solo e automatizar tarefas de geoprocessamento.
 
-### Seja bem-vindo(a) ao meu portfólio! Este espaço reúne projetos, publicações e soluções desenvolvidas na intersecção entre meio ambiente, tecnologia e inteligência artificial.
-----
-<div align="left">
-# 🌟 Sobre Mim
+## Projetos
 
-🌳 **Engenheiro Florestal apaixonado por Natureza e Tecnologia**
-🔬 Visão computacional | Sensoriamento remoto | Drones | Inteligência Artificial aplicada ao meio ambiente
+[**Pulso Verde**](https://github.com/Nicolas1945/pulso-verde): quantos dias a vegetação de Mato Grosso do Sul leva para responder à chuva. Cruza dez anos de NDVI (MODIS) com chuva (CHIRPS) no Google Earth Engine, pixel a pixel. O atraso mediano no estado é de 48 dias.
 
-Com uma trajetória que une ciência, inovação e propósito, atuo desenvolvendo soluções inteligentes para os desafios da conservação, produção florestal e agricultura de precisão. Tenho experiência prática em projetos relacionados ao manejo do solo, prevenção de incéndios florestais e conservação de bacias hidrográficas.
+<a href="https://github.com/Nicolas1945/pulso-verde"><img src="https://raw.githubusercontent.com/Nicolas1945/pulso-verde/main/figuras/pulso_verde_ms.gif" width="420" alt="Animação do verde chegando a Mato Grosso do Sul nos dias seguintes à chuva"></a>
 
-Durante o **mestrado em Engenharia Agrícola**, especializei-me em **sensoriamento remoto com drones**, utilizando IA para detectar doenças na cultura do café com alta precisão. Atualmente, no **doutorado em Entomologia Florestal**, aplico redes neurais profundas (YOLO, Detectron2) para a **detecção automática de insetos-praga** em florestas e sistemas produtivos.
+[**AgriSeg U-Net**](https://github.com/Nicolas1945/AgriSeg_UNet): segmentação de imagens agrícolas com U-Net para achar falhas de plantio, resíduos de madeira e padrões de plantio. Recorta as imagens, treina, faz a predição e exporta o resultado em shapefile.
 
-## 🔹 Propósito
+## Ferramentas
 
-Empregar **tecnologia e ciência de dados** para proteger, monitorar e valorizar os recursos naturais de forma **eficiente e sustentável**.
+| Ferramenta          | Uso                                                   |
+| ------------------- | ----------------------------------------------------- |
+| Python              | Processamento de imagens, modelos de IA, automação    |
+| Google Earth Engine | Séries temporais, NDVI, seleção automática de imagens |
+| PyTorch, YOLO, Detectron2 | Segmentação e detecção de objetos em imagens de drone e satélite |
+| R                   | Estatística e gráficos de dados ambientais            |
+| QGIS, ArcGIS Pro    | Geoprocessamento                                      |
+| DroneDeploy, Pix4D  | Ortomosaicos, NDVI, MDS/MDT                           |
 
-## 🏆 Certificações
+## Cursos
 
-* [x] Python - Python/Santander Open Academy
-* [x] Processamento de imagens de satélite no R - Liguagem R/RadraGeo
-* [x] Especialização em google earth engine  - Python/MASTERGIS
-* [x] Especialização em visão computacional - Python/Sigmoidal*
-* [x] Visao computacional e inteligência artificial aplicado para geoprocessamento  - Python/Ambgeo
+- Python (Santander Open Academy)
+- Processamento de imagens de satélite no R (RadarGeo)
+- Especialização em Google Earth Engine com Python (MasterGIS)
+- Especialização em visão computacional (Sigmoidal)
+- Visão computacional e IA aplicadas ao geoprocessamento (AmbGeo)
 
-## ⚖️ Tecnologias & Ferramentas
+## Contato
 
-| Tecnologia          | Aplicação                                                              |
-| ------------------- | ---------------------------------------------------------------------- |
-| Python              | Processamento de imagens, IA, modelagem,                               |
-| R                   | Análise estatística, visualização de dados ambientais                  |
-| Google Earth Engine | Seleção automática de imagens de satélite, NDVI, mapeamentos temporais |
-| Detectron2, YOLO    | Detecção de objetos, pragas, feixes de madeira                         |
-| QGIS                | Geoprocessamento e integração espacial                                 |
-| DroneDeploy / Pix4D | Ortomosaicos, NDVI, DSM/DTM                                            |
-
-## 💼 Projetos em Destaque
-
-* 🔹 **S2DR3 - Super-resolução de Imagens Sentinel-2**
-  Aumenta a resolução espacial para 1 metro usando deep learning.
-  [Repositório](https://github.com/Nicolas1945/S2DR3-Sentinel2-Superresolucao)
-
-
-## 🔎 Contato
-
-* 📱 [Linktree com links de contato e materiais](https://dot.cards/seunomeaqui)
-* 👤 ORCID: [0000-0002-7518-6458](https://orcid.org/0000-0002-7518-6458)
-* 🔗 [LinkedIn](https://www.linkedin.com/in/seunomeaqui)
-
----
-
-💼 Repositórios organizados para facilitar exploração de exemplos, notebooks e aplicações.
-
-> "Transformar dados em soluções que cuidam da natureza."
+ORCID: [0000-0002-7518-6458](https://orcid.org/0000-0002-7518-6458)
