@@ -30,7 +30,3 @@ Já atuei em projetos de manejo do solo, prevenção de incêndios florestais e 
 - Especialização em Google Earth Engine com Python (MasterGIS)
 - Especialização em visão computacional (Sigmoidal)
 - Visão computacional e IA aplicadas ao geoprocessamento (AmbGeo)
-
-## Contato
-
-ORCID: [0000-0002-7518-6458](https://orcid.org/0000-0002-7518-6458)
